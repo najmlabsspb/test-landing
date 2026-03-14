@@ -1,0 +1,550 @@
+<!DOCTYPE html>
+<html lang="ru">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>NajmLabs — Студия разработки IT-продуктов</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Golos+Text:wght@400;500;600;700&family=Inter:wght@400;500;600;700&family=Fira+Code:wght@400;500;600&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="styles.css">
+</head>
+<body>
+  <!-- Stars Canvas -->
+  <canvas id="stars-canvas"></canvas>
+
+  <!-- Header -->
+  <header class="header" id="header">
+    <div class="header-inner">
+      <div class="logo">
+        <div class="logo-icon">
+          <svg viewBox="0 0 46 47" fill="none" xmlns="http://www.w3.org/2000/svg">
+            <path d="M23 0L28.5 17.5H46L31.75 28.5L37.25 46L23 35.5L8.75 46L14.25 28.5L0 17.5H17.5L23 0Z" fill="url(#logo-grad)"/>
+            <defs><linearGradient id="logo-grad" x1="0" y1="0" x2="46" y2="47"><stop stop-color="#a699ef"/><stop offset="1" stop-color="#e0a453"/></linearGradient></defs>
+          </svg>
+        </div>
+        <div class="logo-divider"></div>
+        <span class="logo-text">NajmLabs</span>
+      </div>
+      <nav class="nav">
+        <a href="#about" class="nav-link">О нас</a>
+        <a href="#services" class="nav-link">Услуги</a>
+        <a href="#portfolio" class="nav-link nav-link--active">Портфолио</a>
+        <a href="#stack" class="nav-link">Стек технологий</a>
+        <a href="#contacts" class="nav-link">Контакты</a>
+      </nav>
+      <div class="header-actions">
+        <button class="btn-icon" aria-label="Связаться">
+          <svg width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="#a699ef" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><circle cx="12" cy="12" r="10"/><path d="M9.09 9a3 3 0 0 1 5.83 1c0 2-3 3-3 3"/><line x1="12" y1="17" x2="12.01" y2="17"/></svg>
+        </button>
+      </div>
+    </div>
+  </header>
+
+  <!-- Main Content -->
+  <main class="content">
+
+    <!-- Hero Section -->
+    <section class="hero" id="hero">
+      <div class="hero-text animate-on-scroll">
+        <h1 class="hero-title">NajmLabs - студия разработки IT-продуктов</h1>
+        <p class="hero-subtitle">Разработка корпоративных сайтов, бизнес-приложений, создание игровых проектов и профессиональный дизайн.</p>
+        <p class="hero-accent">Технологии, которые решают задачи.</p>
+        <a href="#contacts" class="btn-primary">Написать нам</a>
+      </div>
+      <div class="hero-visual animate-on-scroll">
+        <div class="hero-glow"></div>
+        <div class="hero-code-block">
+          <div class="code-window">
+            <div class="code-dots">
+              <span></span><span></span><span></span>
+            </div>
+            <pre class="code-content"><code><span class="code-keyword">const</span> <span class="code-var">project</span> = {
+  <span class="code-key">name</span>: <span class="code-string">"Your Idea"</span>,
+  <span class="code-key">status</span>: <span class="code-string">"launching"</span>,
+  <span class="code-key">team</span>: <span class="code-string">"NajmLabs"</span>
+};
+
+<span class="code-keyword">async function</span> <span class="code-func">build</span>() {
+  <span class="code-keyword">await</span> analyze();
+  <span class="code-keyword">await</span> design();
+  <span class="code-keyword">await</span> develop();
+  <span class="code-keyword">await</span> test();
+  <span class="code-keyword">return</span> release();
+}</code></pre>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- About Us -->
+    <section class="about" id="about">
+      <div class="section-header animate-on-scroll">
+        <div class="section-accent-bar"></div>
+        <h2 class="section-title">О нас</h2>
+      </div>
+
+      <div class="about-block animate-on-scroll">
+        <div class="about-icon-wrapper">
+          <div class="about-icon">
+            <svg width="48" height="48" viewBox="0 0 24 24" fill="none" stroke="#a699ef" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M17 21v-2a4 4 0 0 0-4-4H5a4 4 0 0 0-4 4v2"/><circle cx="9" cy="7" r="4"/><path d="M23 21v-2a4 4 0 0 0-3-3.87"/><path d="M16 3.13a4 4 0 0 1 0 7.75"/></svg>
+          </div>
+        </div>
+        <div class="about-content">
+          <h3 class="about-heading">Сила команды.</h3>
+          <p class="about-heading-accent">Глубина экспертизы.</p>
+          <p class="about-desc">Топовые специалисты из России, за плечами которых — многолетний опыт в международных IT гигантах. Это наша основа для решения амбициозных задач.</p>
+        </div>
+      </div>
+
+      <div class="about-code animate-on-scroll">
+        <div class="about-code-rings">
+          <div class="ring ring-1"></div>
+          <div class="ring ring-2"></div>
+          <div class="ring ring-3"></div>
+        </div>
+        <pre class="about-code-text"><code><span class="code-keyword">fun</span> <span class="code-func">main</span>() {
+   analyze()
+   design()
+   develop()
+   test()
+<span class="code-comment">//fix some bugs...</span>
+   release()
+}</code></pre>
+      </div>
+
+      <div class="about-block animate-on-scroll">
+        <div class="about-icon-wrapper">
+          <div class="about-icon">
+            <svg width="48" height="48" viewBox="0 0 24 24" fill="none" stroke="#a699ef" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><polyline points="16 18 22 12 16 6"/><polyline points="8 6 2 12 8 18"/></svg>
+          </div>
+        </div>
+        <div class="about-content">
+          <h3 class="about-heading">Полный цикл</h3>
+          <p class="about-heading-accent">Digital разработки.</p>
+          <p class="about-desc">От концепции до релиза. Мы ведем проект на всех этапах, обеспечивая целостность и качество конечного решения.</p>
+        </div>
+      </div>
+
+      <div class="about-block animate-on-scroll">
+        <div class="about-icon-wrapper">
+          <div class="about-icon">
+            <span class="about-icon-text">AI</span>
+          </div>
+        </div>
+        <div class="about-content">
+          <h3 class="about-heading">Работаем быстро.</h3>
+          <p class="about-heading-accent">AI-first подход.</p>
+          <p class="about-desc">Для нас искусственный интеллект — это embedded процесс, который делает разработку умнее, быстрее и надежнее. Мы автоматизируем рутину, чтобы фокусироваться на том, что важно: качестве и архитектуре вашего решения.</p>
+        </div>
+      </div>
+    </section>
+
+    <!-- Process -->
+    <section class="process" id="process">
+      <div class="section-header animate-on-scroll">
+        <div class="section-accent-bar"></div>
+        <h2 class="section-title">Процесс работы</h2>
+      </div>
+
+      <div class="process-timeline">
+        <div class="process-line"></div>
+
+        <div class="process-step animate-on-scroll" data-step="1">
+          <div class="process-number active">1</div>
+          <div class="process-connector"></div>
+          <div class="process-content">
+            <h3 class="process-step-title">Анализ и планирование</h3>
+            <p class="process-step-desc">Погружаемся в ваш бизнес, изучаем аудиторию и конкурентов. Создаём детальный план, чтобы каждый следующий шаг был осознанным и эффективным.</p>
+            <p class="process-result-label">Вы получаете:</p>
+            <p class="process-result">Чёткое ТЗ, roadmap проекта и понимание, как будет выглядеть результат.</p>
+          </div>
+        </div>
+
+        <div class="process-step animate-on-scroll" data-step="2">
+          <div class="process-number">2</div>
+          <div class="process-connector"></div>
+          <div class="process-content">
+            <h3 class="process-step-title">Дизайн и прототипирование</h3>
+            <p class="process-step-desc">Создаём интерактивный прототип, который показывает логику сайта. Затем — уникальный дизайн, отражающий ценности вашего бренда и удобный для пользователей.</p>
+            <p class="process-result-label">Вы получаете:</p>
+            <p class="process-result">Готовый дизайн всех экранов в Figma, который можно «пощупать» до начала разработки.</p>
+          </div>
+        </div>
+
+        <div class="process-step animate-on-scroll" data-step="3">
+          <div class="process-number">3</div>
+          <div class="process-connector"></div>
+          <div class="process-content">
+            <h3 class="process-step-title">Разработка</h3>
+            <p class="process-step-desc">Пишем чистый код, настраиваем сервер, интегрируем CMS и платежные системы. Создаём быстрый, безопасный и адаптивный продукт.</p>
+            <p class="process-result-label">Вы получаете:</p>
+            <p class="process-result">Рабочую версию сайта на тестовом домене с возможностью вносить правки.</p>
+          </div>
+        </div>
+
+        <div class="process-step animate-on-scroll" data-step="4">
+          <div class="process-number">4</div>
+          <div class="process-connector"></div>
+          <div class="process-content">
+            <h3 class="process-step-title">Тестирование</h3>
+            <p class="process-step-desc">Проверяем сайт на 20+ устройствах, тестируем скорость, безопасность и удобство. Исправляем мелкие недочёты, чтобы всё работало идеально.</p>
+            <p class="process-result-label">Вы получаете:</p>
+            <p class="process-result">Отчёт по тестированию и полностью готовый к запуску проект.</p>
+          </div>
+        </div>
+
+        <div class="process-step animate-on-scroll" data-step="5">
+          <div class="process-number">5</div>
+          <div class="process-content">
+            <h3 class="process-step-title">Запуск и поддержка</h3>
+            <p class="process-step-desc">Переносим сайт на ваш хостинг, подключаем аналитику и домен. Обучаем вашу команду и остаёмся на связи для оперативной поддержки.</p>
+            <p class="process-result-label">Вы получаете:</p>
+            <p class="process-result">Работающий сайт, доступ в админку и уверенность, что мы всегда поможем.</p>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- Services -->
+    <section class="services" id="services">
+      <div class="section-header animate-on-scroll">
+        <div class="section-accent-bar"></div>
+        <h2 class="section-title">Услуги</h2>
+      </div>
+
+      <div class="services-container">
+        <div class="services-nav animate-on-scroll">
+          <button class="service-tab active" data-tab="mobile">
+            <div class="service-tab-icon">
+              <svg width="32" height="32" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><rect x="5" y="2" width="14" height="20" rx="2" ry="2"/><line x1="12" y1="18" x2="12.01" y2="18"/></svg>
+            </div>
+            <span>Mobile</span>
+          </button>
+          <button class="service-tab" data-tab="web">
+            <div class="service-tab-icon">
+              <svg width="32" height="32" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><rect x="2" y="3" width="20" height="14" rx="2" ry="2"/><line x1="8" y1="21" x2="16" y2="21"/><line x1="12" y1="17" x2="12" y2="21"/></svg>
+            </div>
+            <span>Web</span>
+          </button>
+          <button class="service-tab" data-tab="design">
+            <div class="service-tab-icon">
+              <svg width="32" height="32" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M12 19l7-7 3 3-7 7-3-3z"/><path d="M18 13l-1.5-7.5L2 2l3.5 14.5L13 18l5-5z"/><path d="M2 2l7.586 7.586"/><circle cx="11" cy="11" r="2"/></svg>
+            </div>
+            <span>Design</span>
+          </button>
+          <button class="service-tab" data-tab="gamedev">
+            <div class="service-tab-icon">
+              <svg width="32" height="32" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><line x1="6" y1="11" x2="10" y2="11"/><line x1="8" y1="9" x2="8" y2="13"/><line x1="15" y1="12" x2="15.01" y2="12"/><line x1="18" y1="10" x2="18.01" y2="10"/><path d="M17.32 5H6.68a4 4 0 00-3.978 3.59c-.006.052-.01.101-.017.152C2.604 9.416 2 14.456 2 16a3 3 0 003 3c1 0 1.5-.5 2-1l1.414-1.414A2 2 0 019.828 16h4.344a2 2 0 011.414.586L17 18c.5.5 1 1 2 1a3 3 0 003-3c0-1.544-.604-6.584-.685-7.258-.007-.05-.011-.1-.017-.151A4 4 0 0017.32 5z"/></svg>
+            </div>
+            <span>GameDev</span>
+          </button>
+        </div>
+
+        <div class="services-cards">
+          <!-- Mobile -->
+          <div class="service-card active" data-card="mobile">
+            <div class="service-card-header">
+              <div class="service-card-icon-wrap">
+                <svg width="32" height="32" viewBox="0 0 24 24" fill="none" stroke="#e9c788" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><rect x="5" y="2" width="14" height="20" rx="2" ry="2"/><line x1="12" y1="18" x2="12.01" y2="18"/></svg>
+              </div>
+              <h3 class="service-card-title">Mobile</h3>
+            </div>
+            <p class="service-card-desc">Превращаем идеи в мобильные хиты: от MVP до enterprise-решений, которыми пользуются ежедневно</p>
+            <p class="service-card-label">Что мы предлагаем :</p>
+            <ul class="service-card-list">
+              <li>Разработка под iOS/Android с упором на производительность</li>
+              <li>Кроссплатформенные решения (Flutter, React Native) для быстрого запуска</li>
+              <li>Полный цикл: от идеи и прототипа до публикации в Store</li>
+              <li>Интеграция с любыми API, CRM и эквайрингом</li>
+              <li>Глубокая проработка UX/UI для удержания пользователей</li>
+            </ul>
+          </div>
+
+          <!-- Web -->
+          <div class="service-card" data-card="web">
+            <div class="service-card-header">
+              <div class="service-card-icon-wrap">
+                <svg width="32" height="32" viewBox="0 0 24 24" fill="none" stroke="#e9c788" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><rect x="2" y="3" width="20" height="14" rx="2" ry="2"/><line x1="8" y1="21" x2="16" y2="21"/><line x1="12" y1="17" x2="12" y2="21"/></svg>
+              </div>
+              <h3 class="service-card-title">Web</h3>
+            </div>
+            <p class="service-card-desc">Создаём высоконагруженные веб-приложения и корпоративные сайты, которые работают безупречно</p>
+            <p class="service-card-label">Что мы предлагаем :</p>
+            <ul class="service-card-list">
+              <li>Корпоративные сайты и лендинги с продающим дизайном</li>
+              <li>SPA/PWA на React, Next.js, Vue.js</li>
+              <li>Бэкенд на Node.js, Python, Go с микросервисной архитектурой</li>
+              <li>Интеграция с CRM, ERP, платёжными системами</li>
+              <li>SEO-оптимизация и высокая скорость загрузки</li>
+            </ul>
+          </div>
+
+          <!-- Design -->
+          <div class="service-card" data-card="design">
+            <div class="service-card-header">
+              <div class="service-card-icon-wrap">
+                <svg width="32" height="32" viewBox="0 0 24 24" fill="none" stroke="#e9c788" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M12 19l7-7 3 3-7 7-3-3z"/><path d="M18 13l-1.5-7.5L2 2l3.5 14.5L13 18l5-5z"/><path d="M2 2l7.586 7.586"/><circle cx="11" cy="11" r="2"/></svg>
+              </div>
+              <h3 class="service-card-title">Design</h3>
+            </div>
+            <p class="service-card-desc">Проектируем интерфейсы, которые влюбляют пользователей и конвертируют посетителей в клиентов</p>
+            <p class="service-card-label">Что мы предлагаем :</p>
+            <ul class="service-card-list">
+              <li>UX/UI дизайн мобильных и веб-приложений</li>
+              <li>Дизайн-системы и компонентные библиотеки</li>
+              <li>Брендинг и фирменный стиль</li>
+              <li>Прототипирование и юзабилити-тестирование</li>
+              <li>Motion-дизайн и анимации интерфейсов</li>
+            </ul>
+          </div>
+
+          <!-- GameDev -->
+          <div class="service-card" data-card="gamedev">
+            <div class="service-card-header">
+              <div class="service-card-icon-wrap">
+                <svg width="32" height="32" viewBox="0 0 24 24" fill="none" stroke="#e9c788" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><line x1="6" y1="11" x2="10" y2="11"/><line x1="8" y1="9" x2="8" y2="13"/><line x1="15" y1="12" x2="15.01" y2="12"/><line x1="18" y1="10" x2="18.01" y2="10"/><path d="M17.32 5H6.68a4 4 0 00-3.978 3.59c-.006.052-.01.101-.017.152C2.604 9.416 2 14.456 2 16a3 3 0 003 3c1 0 1.5-.5 2-1l1.414-1.414A2 2 0 019.828 16h4.344a2 2 0 011.414.586L17 18c.5.5 1 1 2 1a3 3 0 003-3c0-1.544-.604-6.584-.685-7.258-.007-.05-.011-.1-.017-.151A4 4 0 0017.32 5z"/></svg>
+              </div>
+              <h3 class="service-card-title">GameDev</h3>
+            </div>
+            <p class="service-card-desc">Разрабатываем игры на Unreal Engine и Unity — от казуальных мобильных до AAA-проектов</p>
+            <p class="service-card-label">Что мы предлагаем :</p>
+            <ul class="service-card-list">
+              <li>Разработка на Unreal Engine 5 и Unity</li>
+              <li>3D-моделирование и анимация персонажей</li>
+              <li>Мультиплеерные решения и серверная инфраструктура</li>
+              <li>VR/AR приложения и иммерсивные опыты</li>
+              <li>Оптимизация производительности и портирование</li>
+            </ul>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- Portfolio -->
+    <section class="portfolio" id="portfolio">
+      <div class="section-header animate-on-scroll">
+        <div class="section-accent-bar"></div>
+        <h2 class="section-title">Портфолио</h2>
+      </div>
+
+      <div class="portfolio-container animate-on-scroll">
+        <div class="portfolio-tabs">
+          <button class="portfolio-tab active" data-ptab="0">Web</button>
+          <button class="portfolio-tab" data-ptab="1">Яндекс Еда</button>
+          <button class="portfolio-tab" data-ptab="2">FinTech App</button>
+        </div>
+
+        <div class="portfolio-slider">
+          <div class="portfolio-slide active" data-pslide="0">
+            <div class="portfolio-image">
+              <div class="portfolio-mockup">
+                <div class="mockup-browser">
+                  <div class="mockup-dots"><span></span><span></span><span></span></div>
+                  <div class="mockup-url">www.example-project.ru</div>
+                </div>
+                <div class="mockup-screen">
+                  <div class="mockup-content">
+                    <div class="mockup-hero-block"></div>
+                    <div class="mockup-grid">
+                      <div class="mockup-card"></div>
+                      <div class="mockup-card"></div>
+                      <div class="mockup-card"></div>
+                    </div>
+                  </div>
+                </div>
+              </div>
+            </div>
+            <div class="portfolio-info">
+              <h3 class="portfolio-project-name">E-Commerce Platform</h3>
+              <h4 class="portfolio-project-subtitle">Мы достигли</h4>
+              <p class="portfolio-project-desc">Разработали высоконагруженную платформу электронной коммерции с интеграцией платёжных систем, системой рекомендаций и аналитикой в реальном времени.</p>
+              <ul class="portfolio-achievements">
+                <li><span class="check-icon">&#10003;</span> Конверсия выросла на 47%</li>
+                <li><span class="check-icon">&#10003;</span> Скорость загрузки менее 1.5 секунд</li>
+                <li><span class="check-icon">&#10003;</span> 50 000+ активных пользователей в месяц</li>
+              </ul>
+            </div>
+          </div>
+
+          <div class="portfolio-slide" data-pslide="1">
+            <div class="portfolio-image">
+              <div class="portfolio-mockup phone-mockup">
+                <div class="phone-notch"></div>
+                <div class="mockup-screen">
+                  <div class="mockup-content app-content">
+                    <div class="app-header-mock"></div>
+                    <div class="app-search-mock"></div>
+                    <div class="app-cards-mock">
+                      <div class="app-card-mock"></div>
+                      <div class="app-card-mock"></div>
+                    </div>
+                  </div>
+                </div>
+              </div>
+            </div>
+            <div class="portfolio-info">
+              <h3 class="portfolio-project-name">Яндекс Еда</h3>
+              <h4 class="portfolio-project-subtitle">Мы достигли</h4>
+              <p class="portfolio-project-desc">Участвовали в разработке ключевых функций мобильного приложения, оптимизировали производительность и улучшили пользовательский опыт.</p>
+              <ul class="portfolio-achievements">
+                <li><span class="check-icon">&#10003;</span> Crash-free 99%</li>
+                <li><span class="check-icon">&#10003;</span> Увеличили retention пользователей в 3 раза</li>
+                <li><span class="check-icon">&#10003;</span> Топ-10 приложений Google Play</li>
+              </ul>
+            </div>
+          </div>
+
+          <div class="portfolio-slide" data-pslide="2">
+            <div class="portfolio-image">
+              <div class="portfolio-mockup phone-mockup">
+                <div class="phone-notch"></div>
+                <div class="mockup-screen">
+                  <div class="mockup-content app-content fintech-content">
+                    <div class="fin-chart-mock"></div>
+                    <div class="fin-stats-mock">
+                      <div class="fin-stat"></div>
+                      <div class="fin-stat"></div>
+                    </div>
+                  </div>
+                </div>
+              </div>
+            </div>
+            <div class="portfolio-info">
+              <h3 class="portfolio-project-name">FinTech App</h3>
+              <h4 class="portfolio-project-subtitle">Мы достигли</h4>
+              <p class="portfolio-project-desc">Создали защищённое банковское приложение с биометрической аутентификацией, мгновенными переводами и инвестиционным модулем.</p>
+              <ul class="portfolio-achievements">
+                <li><span class="check-icon">&#10003;</span> PCI DSS сертификация пройдена</li>
+                <li><span class="check-icon">&#10003;</span> 200 000+ транзакций в день</li>
+                <li><span class="check-icon">&#10003;</span> Рейтинг 4.8 в App Store</li>
+              </ul>
+            </div>
+          </div>
+        </div>
+
+        <div class="portfolio-nav">
+          <button class="portfolio-arrow portfolio-prev" aria-label="Previous">
+            <svg width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><polyline points="15 18 9 12 15 6"/></svg>
+          </button>
+          <button class="portfolio-arrow portfolio-next" aria-label="Next">
+            <svg width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><polyline points="9 18 15 12 9 6"/></svg>
+          </button>
+        </div>
+      </div>
+    </section>
+
+    <!-- Tech Stack -->
+    <section class="stack" id="stack">
+      <div class="section-header animate-on-scroll">
+        <div class="section-accent-bar"></div>
+        <h2 class="section-title">Стек технологий</h2>
+      </div>
+
+      <div class="stack-cloud animate-on-scroll">
+        <div class="stack-icon" data-label="React" style="--x: 15%; --y: 30%; --size: 150px; --delay: 0s;">
+          <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/react/react-original.svg" alt="React">
+        </div>
+        <div class="stack-icon" data-label="Next.js" style="--x: 30%; --y: 55%; --size: 150px; --delay: 0.2s;">
+          <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/nextjs/nextjs-original.svg" alt="Next.js" class="invert-icon">
+        </div>
+        <div class="stack-icon" data-label="Node.js" style="--x: 68%; --y: 35%; --size: 150px; --delay: 0.4s;">
+          <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/nodejs/nodejs-original.svg" alt="Node.js">
+        </div>
+        <div class="stack-icon" data-label="Kotlin" style="--x: 52%; --y: 15%; --size: 150px; --delay: 0.6s;">
+          <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/kotlin/kotlin-original.svg" alt="Kotlin">
+        </div>
+        <div class="stack-icon" data-label="Flutter" style="--x: 83%; --y: 20%; --size: 130px; --delay: 0.8s;">
+          <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/flutter/flutter-original.svg" alt="Flutter">
+        </div>
+        <div class="stack-icon" data-label="TypeScript" style="--x: 42%; --y: 70%; --size: 140px; --delay: 1s;">
+          <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/typescript/typescript-original.svg" alt="TypeScript">
+        </div>
+        <div class="stack-icon" data-label="Figma" style="--x: 10%; --y: 70%; --size: 130px; --delay: 1.2s;">
+          <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/figma/figma-original.svg" alt="Figma">
+        </div>
+        <div class="stack-icon" data-label="Swift" style="--x: 60%; --y: 60%; --size: 140px; --delay: 1.4s;">
+          <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/swift/swift-original.svg" alt="Swift">
+        </div>
+        <div class="stack-icon faded" data-label="Python" style="--x: 78%; --y: 65%; --size: 120px; --delay: 1.6s;">
+          <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/python/python-original.svg" alt="Python">
+        </div>
+        <div class="stack-icon faded" data-label="Docker" style="--x: 25%; --y: 10%; --size: 120px; --delay: 1.8s;">
+          <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/docker/docker-original.svg" alt="Docker">
+        </div>
+        <div class="stack-icon faded" data-label="PostgreSQL" style="--x: 90%; --y: 48%; --size: 120px; --delay: 2s;">
+          <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/postgresql/postgresql-original.svg" alt="PostgreSQL">
+        </div>
+        <div class="stack-icon" data-label="Go" style="--x: 5%; --y: 50%; --size: 130px; --delay: 2.2s;">
+          <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/go/go-original-wordmark.svg" alt="Go">
+        </div>
+      </div>
+    </section>
+
+    <!-- Contacts -->
+    <section class="contacts" id="contacts">
+      <div class="section-header animate-on-scroll">
+        <div class="section-accent-bar"></div>
+        <h2 class="section-title">Связаться с нами</h2>
+      </div>
+
+      <div class="contacts-container animate-on-scroll">
+        <form class="contact-form" id="contactForm">
+          <div class="form-row">
+            <div class="form-group">
+              <input type="text" class="form-input" placeholder="Имя" required>
+            </div>
+            <div class="form-group">
+              <input type="tel" class="form-input" placeholder="Телефон">
+            </div>
+          </div>
+          <div class="form-row">
+            <div class="form-group">
+              <input type="email" class="form-input" placeholder="Почта*" required>
+            </div>
+            <div class="form-group form-group--large">
+              <textarea class="form-input form-textarea" placeholder="Расскажите о проекте" rows="4"></textarea>
+            </div>
+          </div>
+          <button type="submit" class="btn-primary btn-submit">Отправить заявку</button>
+        </form>
+
+        <div class="contacts-info">
+          <div class="contact-item">
+            <svg width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="#a699ef" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M4 4h16c1.1 0 2 .9 2 2v12c0 1.1-.9 2-2 2H4c-1.1 0-2-.9-2-2V6c0-1.1.9-2 2-2z"/><polyline points="22,6 12,13 2,6"/></svg>
+            <span>info@najmlabs.com</span>
+          </div>
+          <div class="contact-item">
+            <svg width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="#a699ef" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M22 16.92v3a2 2 0 0 1-2.18 2 19.79 19.79 0 0 1-8.63-3.07 19.5 19.5 0 0 1-6-6 19.79 19.79 0 0 1-3.07-8.67A2 2 0 0 1 4.11 2h3a2 2 0 0 1 2 1.72c.127.96.361 1.903.7 2.81a2 2 0 0 1-.45 2.11L8.09 9.91a16 16 0 0 0 6 6l1.27-1.27a2 2 0 0 1 2.11-.45c.907.339 1.85.573 2.81.7A2 2 0 0 1 22 16.92z"/></svg>
+            <span>+7 (999) 123-45-67</span>
+          </div>
+          <div class="contact-item">
+            <svg width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="#a699ef" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M21 11.5a8.38 8.38 0 0 1-.9 3.8 8.5 8.5 0 0 1-7.6 4.7 8.38 8.38 0 0 1-3.8-.9L3 21l1.9-5.7a8.38 8.38 0 0 1-.9-3.8 8.5 8.5 0 0 1 4.7-7.6 8.38 8.38 0 0 1 3.8-.9h.5a8.48 8.48 0 0 1 8 8v.5z"/></svg>
+            <span>Telegram: @najmlabs</span>
+          </div>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <!-- Footer -->
+  <footer class="footer">
+    <div class="footer-inner">
+      <div class="footer-logo">
+        <span class="logo-text">NajmLabs</span>
+      </div>
+      <p class="footer-copy">&copy; 2024 NajmLabs. Все права защищены.</p>
+      <div class="footer-socials">
+        <a href="#" class="social-link" aria-label="Telegram">
+          <svg width="20" height="20" viewBox="0 0 24 24" fill="#a699ef"><path d="M11.944 0A12 12 0 0 0 0 12a12 12 0 0 0 12 12 12 12 0 0 0 12-12A12 12 0 0 0 12 0a12 12 0 0 0-.056 0zm4.962 7.224c.1-.002.321.023.465.14a.506.506 0 0 1 .171.325c.016.093.036.306.02.472-.18 1.898-.962 6.502-1.36 8.627-.168.9-.499 1.201-.82 1.23-.696.065-1.225-.46-1.9-.902-1.056-.693-1.653-1.124-2.678-1.8-1.185-.78-.417-1.21.258-1.91.177-.184 3.247-2.977 3.307-3.23.007-.032.014-.15-.056-.212s-.174-.041-.249-.024c-.106.024-1.793 1.14-5.061 3.345-.48.33-.913.49-1.302.48-.428-.008-1.252-.241-1.865-.44-.752-.245-1.349-.374-1.297-.789.027-.216.325-.437.893-.663 3.498-1.524 5.83-2.529 6.998-3.014 3.332-1.386 4.025-1.627 4.476-1.635z"/></svg>
+        </a>
+        <a href="#" class="social-link" aria-label="GitHub">
+          <svg width="20" height="20" viewBox="0 0 24 24" fill="#a699ef"><path d="M12 0c-6.626 0-12 5.373-12 12 0 5.302 3.438 9.8 8.207 11.387.599.111.793-.261.793-.577v-2.234c-3.338.726-4.033-1.416-4.033-1.416-.546-1.387-1.333-1.756-1.333-1.756-1.089-.745.083-.729.083-.729 1.205.084 1.839 1.237 1.839 1.237 1.07 1.834 2.807 1.304 3.492.997.107-.775.418-1.305.762-1.604-2.665-.305-5.467-1.334-5.467-5.931 0-1.311.469-2.381 1.236-3.221-.124-.303-.535-1.524.117-3.176 0 0 1.008-.322 3.301 1.23.957-.266 1.983-.399 3.003-.404 1.02.005 2.047.138 3.006.404 2.291-1.552 3.297-1.23 3.297-1.23.653 1.653.242 2.874.118 3.176.77.84 1.235 1.911 1.235 3.221 0 4.609-2.807 5.624-5.479 5.921.43.372.823 1.102.823 2.222v3.293c0 .319.192.694.801.576 4.765-1.589 8.199-6.086 8.199-11.386 0-6.627-5.373-12-12-12z"/></svg>
+        </a>
+      </div>
+    </div>
+  </footer>
+
+  <script src="script.js"></script>
+</body>
+</html>
